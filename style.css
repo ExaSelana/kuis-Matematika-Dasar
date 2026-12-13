@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:linear-gradient(135deg,#fef3c7,#dbeafe);color:#1f2937;padding:20px}
+.card{width:min(520px,100%);background:white;border-radius:24px;padding:32px;box-shadow:0 20px 50px #0002;text-align:center}
+h1{margin-top:0}.meta{display:flex;justify-content:space-between;font-weight:700}.bar{height:10px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin:14px 0}.bar div{height:100%;width:10%;background:#f59e0b;transition:.3s}
+#question{font-size:44px;margin:28px 0}input{width:100%;font-size:22px;padding:14px;border:2px solid #d1d5db;border-radius:14px;text-align:center}
+button{width:100%;margin-top:14px;padding:14px;border:0;border-radius:14px;background:#2563eb;color:white;font-size:18px;font-weight:700;cursor:pointer}button:hover{background:#1d4ed8}
+#feedback{min-height:28px;font-weight:700}.correct{color:#15803d}.wrong{color:#dc2626}
